@@ -1,83 +1,95 @@
 # UPI Payment Success Rate & Failure Analysis
 
-**Portfolio project | MySQL 8.0 | Power BI | Synthetic fintech payments data**
+**Portfolio project | MySQL 8.0 | Synthetic fintech payments data**
 
 ## Overview
-An end-to-end business analytics case study investigating payment-intent success, failed attempts, bank and merchant performance, retry recovery and processing latency.
 
-> **Data disclaimer:** All data is synthetic. This is an independent portfolio project and is not affiliated with, commissioned by, or based on internal PhonePe or NPCI data. Bank/merchant labels and response codes are illustrative.
+An independent SQL business-analysis case study investigating payment success and failure, bank performance, response-code patterns, retry outcomes, hourly trends and merchant-category differences.
+
+> **Data disclaimer:** All data is synthetic. This project is not affiliated with, commissioned by, or based on internal PhonePe or NPCI data. Bank and merchant labels and response codes are illustrative.
 
 ## Business problem
-A fictional digital payments platform wants to understand where unsuccessful payment intents are concentrated and what should be investigated to improve payment reliability.
+
+A fictional digital payments platform wants to understand where unsuccessful payment transactions are concentrated and what should be investigated to improve payment reliability.
 
 ## Dataset
-- 20,000 unique payment intents
+
+- 20,000 unique payment transactions
+- 21,240 payment-attempt records
 - 8 synthetic bank labels
 - 80 synthetic merchants
 - 3 platforms
-- Attempt-level response and latency records
 - Date range: 1–30 October 2025
 
-See [`docs/data_dictionary.md`](docs/data_dictionary.md), [`docs/kpi_definitions.md`](docs/kpi_definitions.md) and [`docs/business_problem.md`](docs/business_problem.md).
+## Project documentation
 
-## Repository structure
-```text
-phonepe-ba-project01/
-├── data/
-│   ├── banks.csv
-│   ├── merchants.csv
-│   ├── platforms.csv
-│   ├── transactions.csv
-│   └── payment_attempts.csv
-├── sql/
-│   ├── 01_schema.sql
-│   └── 02_analysis_queries.sql
-├── docs/
-│   ├── business_problem.md
-│   ├── data_dictionary.md
-│   └── kpi_definitions.md
-├── powerbi/
-│   └── (add your .pbix file and dashboard screenshots)
-└── README.md
-```
+- [Business problem](business_problem.md)
+- [Data dictionary](data_dictionary.md)
+- [KPI definitions](kpi_definitions.md)
+- [Dataset metadata](dataset_metadata.json)
+- [Dataset quality snapshot](dataset_quality_snapshot.json)
+- [Detailed analysis findings and recommendations](docs/analysis_findings.md)
+
+## SQL files
+
+- [MySQL schema](01_schema.sql)
+- [Analysis queries](02_analysis_queries.sql)
+
+## Data files
+
+- [Banks](banks.csv)
+- [Merchants](merchants.csv)
+- [Platforms](platforms.csv)
+- [Transactions](transactions.csv)
+- [Payment attempts](payment_attempts.csv)
+
+## Key findings from the synthetic analysis
+
+- Overall transaction success rate: **94.37%**.
+- Bank E had the highest bank-level failure rate: **9.13%**.
+- Issuer-unavailability and timeout codes represented **59.74%** of Bank E's failed attempts.
+- Bank E's 06:00 failure rate was **13.00%**, compared with **3.37%** for Bank A at the same hour.
+- Bank E had the highest failure rate in seven of eight merchant categories.
+
+See [the detailed findings](docs/analysis_findings.md) for denominators, tables, caveats and recommendations.
 
 ## MySQL setup
-1. Install/use MySQL 8.0+ and open MySQL Workbench.
-2. Run `sql/01_schema.sql` to create the database and tables.
-3. Import CSVs using **Table Data Import Wizard** in this order:
+
+1. Use MySQL 8.0+ and open MySQL Workbench.
+2. Run `01_schema.sql` to create the database and tables.
+3. Import the CSV files using **Table Data Import Wizard** in this order:
    - `banks.csv`
    - `merchants.csv`
    - `platforms.csv`
    - `transactions.csv`
    - `payment_attempts.csv`
-4. Run `sql/02_analysis_queries.sql` query by query.
+4. Run `02_analysis_queries.sql` query by query.
 
-If using `LOAD DATA LOCAL INFILE`, enable local data loading in your MySQL client and configure the correct local file paths. Do not run bulk imports before creating the tables.
-
-## Suggested dashboard pages
-1. **Executive Overview:** transaction volume, success rate, failure rate, successful value, daily trend.
-2. **Performance Breakdown:** bank, merchant category, region and platform.
-3. **Failure Diagnostics:** response code mix, hourly failure pattern, retry recovery.
-4. **Latency Analysis:** average and P95 latency by bank, platform and hour.
+If using `LOAD DATA LOCAL INFILE`, enable local data loading in your MySQL client and configure the correct local file paths. Create the tables before importing data.
 
 ## Analytical discipline
-- Distinguish unique payment intents from individual attempts.
+
+- Distinguish unique payment transactions (intents) from individual payment attempts.
 - State the denominator for every rate.
 - Display sample sizes with segment-level rates.
 - Treat associations as investigative leads, not causal proof.
-- Separate attempted transaction value from successful transaction value.
+- Separate failed attempts from failed transactions.
+- Do not present synthetic results as actual PhonePe or NPCI performance.
 
-## Current status
+## Project status
+
 - [x] Business problem and scope defined
 - [x] Synthetic dataset generated
-- [x] Data dictionary documented
-- [x] KPI definitions documented
-- [x] MySQL schema prepared
-- [x] Starter SQL analysis queries prepared
-- [ ] Validate imported data and run analysis
+- [x] Data dictionary and KPI definitions documented
+- [x] MySQL schema and starter analysis queries prepared
+- [x] Data imported and initial validation completed
+- [x] Bank, failure-reason, retry, hourly and merchant-category analysis completed
+- [x] Findings and recommendations documented
+- [ ] Validate retry recovery using ordered attempt histories
+- [ ] Complete latency and P95 analysis
 - [ ] Build Power BI dashboard
-- [ ] Write evidence-backed findings and recommendations
-- [ ] Prepare final case-study presentation
+- [ ] Final portfolio review
 
 ## Author
-Ankitha G Nayaka, Contact- ankgnayaka@gmail.com.
+
+Ankitha G Nayaka
