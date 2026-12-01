@@ -1,0 +1,12 @@
+{
+  "transactions_rows": 20000,
+  "attempt_rows": 21240,
+  "transaction_success_rate_pct": 94.36,
+  "transaction_failure_rate_pct": 5.64,
+  "avg_attempts_per_transaction": 1.06,
+  "first_attempt_success_rate_pct": 92.2,
+  "missing_values_transactions": 0,
+  "missing_values_attempts": 0,
+  "date_min": "2025-10-01 00:03:00",
+  "date_max": "2025-10-30 23:58:00"
+}

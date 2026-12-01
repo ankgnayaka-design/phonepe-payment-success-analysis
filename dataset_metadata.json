@@ -1,0 +1,13 @@
+{
+  "dataset_type": "synthetic",
+  "date_range": [
+    "2025-10-01",
+    "2025-10-30"
+  ],
+  "transaction_count": 20000,
+  "attempt_count": 21240,
+  "bank_count": 8,
+  "merchant_count": 80,
+  "platform_count": 3,
+  "seed": 42
+}

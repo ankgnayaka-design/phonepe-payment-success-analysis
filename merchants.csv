@@ -1,0 +1,81 @@
+merchant_id,merchant_name,merchant_category,region,merchant_size,onboarded_date
+1,Merchant_001,Grocery,Hyderabad,Large,2025-01-01
+2,Merchant_002,Food & Beverage,Kolkata,Small,2025-01-01
+3,Merchant_003,Travel,Mumbai,Small,2025-01-01
+4,Merchant_004,Utilities,Chennai,Large,2025-01-01
+5,Merchant_005,E-commerce,Jaipur,Medium,2025-01-01
+6,Merchant_006,Healthcare,Delhi NCR,Small,2025-01-01
+7,Merchant_007,Education,Pune,Small,2025-01-01
+8,Merchant_008,Entertainment,Bengaluru,Small,2025-01-01
+9,Merchant_009,Grocery,Hyderabad,Large,2025-01-01
+10,Merchant_010,Food & Beverage,Kolkata,Small,2025-01-01
+11,Merchant_011,Travel,Mumbai,Large,2025-01-01
+12,Merchant_012,Utilities,Chennai,Large,2025-01-01
+13,Merchant_013,E-commerce,Jaipur,Large,2025-01-01
+14,Merchant_014,Healthcare,Delhi NCR,Small,2025-01-01
+15,Merchant_015,Education,Pune,Large,2025-01-01
+16,Merchant_016,Entertainment,Bengaluru,Medium,2025-01-01
+17,Merchant_017,Grocery,Hyderabad,Small,2025-01-01
+18,Merchant_018,Food & Beverage,Kolkata,Small,2025-01-01
+19,Merchant_019,Travel,Mumbai,Small,2025-01-01
+20,Merchant_020,Utilities,Chennai,Small,2025-01-01
+21,Merchant_021,E-commerce,Jaipur,Small,2025-01-01
+22,Merchant_022,Healthcare,Delhi NCR,Large,2025-01-01
+23,Merchant_023,Education,Pune,Large,2025-01-01
+24,Merchant_024,Entertainment,Bengaluru,Small,2025-01-01
+25,Merchant_025,Grocery,Hyderabad,Large,2025-01-01
+26,Merchant_026,Food & Beverage,Kolkata,Small,2025-01-01
+27,Merchant_027,Travel,Mumbai,Large,2025-01-01
+28,Merchant_028,Utilities,Chennai,Large,2025-01-01
+29,Merchant_029,E-commerce,Jaipur,Large,2025-01-01
+30,Merchant_030,Healthcare,Delhi NCR,Large,2025-01-01
+31,Merchant_031,Education,Pune,Medium,2025-01-01
+32,Merchant_032,Entertainment,Bengaluru,Small,2025-01-01
+33,Merchant_033,Grocery,Hyderabad,Medium,2025-01-01
+34,Merchant_034,Food & Beverage,Kolkata,Large,2025-01-01
+35,Merchant_035,Travel,Mumbai,Medium,2025-01-01
+36,Merchant_036,Utilities,Chennai,Small,2025-01-01
+37,Merchant_037,E-commerce,Jaipur,Small,2025-01-01
+38,Merchant_038,Healthcare,Delhi NCR,Large,2025-01-01
+39,Merchant_039,Education,Pune,Medium,2025-01-01
+40,Merchant_040,Entertainment,Bengaluru,Medium,2025-01-01
+41,Merchant_041,Grocery,Hyderabad,Medium,2025-01-01
+42,Merchant_042,Food & Beverage,Kolkata,Small,2025-01-01
+43,Merchant_043,Travel,Mumbai,Small,2025-01-01
+44,Merchant_044,Utilities,Chennai,Medium,2025-01-01
+45,Merchant_045,E-commerce,Jaipur,Small,2025-01-01
+46,Merchant_046,Healthcare,Delhi NCR,Small,2025-01-01
+47,Merchant_047,Education,Pune,Medium,2025-01-01
+48,Merchant_048,Entertainment,Bengaluru,Small,2025-01-01
+49,Merchant_049,Grocery,Hyderabad,Medium,2025-01-01
+50,Merchant_050,Food & Beverage,Kolkata,Medium,2025-01-01
+51,Merchant_051,Travel,Mumbai,Large,2025-01-01
+52,Merchant_052,Utilities,Chennai,Medium,2025-01-01
+53,Merchant_053,E-commerce,Jaipur,Small,2025-01-01
+54,Merchant_054,Healthcare,Delhi NCR,Large,2025-01-01
+55,Merchant_055,Education,Pune,Medium,2025-01-01
+56,Merchant_056,Entertainment,Bengaluru,Large,2025-01-01
+57,Merchant_057,Grocery,Hyderabad,Small,2025-01-01
+58,Merchant_058,Food & Beverage,Kolkata,Medium,2025-01-01
+59,Merchant_059,Travel,Mumbai,Small,2025-01-01
+60,Merchant_060,Utilities,Chennai,Large,2025-01-01
+61,Merchant_061,E-commerce,Jaipur,Medium,2025-01-01
+62,Merchant_062,Healthcare,Delhi NCR,Large,2025-01-01
+63,Merchant_063,Education,Pune,Large,2025-01-01
+64,Merchant_064,Entertainment,Bengaluru,Medium,2025-01-01
+65,Merchant_065,Grocery,Hyderabad,Large,2025-01-01
+66,Merchant_066,Food & Beverage,Kolkata,Small,2025-01-01
+67,Merchant_067,Travel,Mumbai,Large,2025-01-01
+68,Merchant_068,Utilities,Chennai,Small,2025-01-01
+69,Merchant_069,E-commerce,Jaipur,Small,2025-01-01
+70,Merchant_070,Healthcare,Delhi NCR,Large,2025-01-01
+71,Merchant_071,Education,Pune,Small,2025-01-01
+72,Merchant_072,Entertainment,Bengaluru,Medium,2025-01-01
+73,Merchant_073,Grocery,Hyderabad,Small,2025-01-01
+74,Merchant_074,Food & Beverage,Kolkata,Small,2025-01-01
+75,Merchant_075,Travel,Mumbai,Small,2025-01-01
+76,Merchant_076,Utilities,Chennai,Medium,2025-01-01
+77,Merchant_077,E-commerce,Jaipur,Medium,2025-01-01
+78,Merchant_078,Healthcare,Delhi NCR,Medium,2025-01-01
+79,Merchant_079,Education,Pune,Large,2025-01-01
+80,Merchant_080,Entertainment,Bengaluru,Medium,2025-01-01

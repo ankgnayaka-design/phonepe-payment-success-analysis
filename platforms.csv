@@ -1,0 +1,4 @@
+platform_id,platform_name,channel
+1,Android,App
+2,iOS,App
+3,Web,Browser
