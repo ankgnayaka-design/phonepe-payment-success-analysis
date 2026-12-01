@@ -80,4 +80,4 @@ If using `LOAD DATA LOCAL INFILE`, enable local data loading in your MySQL clien
 - [ ] Prepare final case-study presentation
 
 ## Author
-Add your name, LinkedIn and contact details before publishing.
+Ankitha G Nayaka, Contact- ankgnayaka@gmail.com.
